@@ -1,0 +1,43 @@
+{
+  "presets": {
+    "1": {
+      "mode": 11,
+      "name": "1 · Chasers"
+    },
+    "2": {
+      "mode": 8,
+      "name": "2 · Aurora"
+    },
+    "3": {
+      "mode": 10,
+      "name": "3 · Wskaźnik poziomu"
+    },
+    "4": {
+      "mode": 9,
+      "name": "4 · Pulsowanie"
+    },
+    "5": {
+      "mode": 4,
+      "name": "5 · Fala"
+    },
+    "6": {
+      "mode": 1,
+      "name": "6 · Cykl kolorów"
+    }
+  },
+  "brightness": {
+    "min": 32,
+    "max": 224,
+    "presets": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  "color_presets": [
+    1
+  ]
+}
